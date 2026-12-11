@@ -9,9 +9,7 @@ final appRouter = GoRouter(
     GoRoute(
       name: RouteNames.home,
       path: RoutePaths.home,
-      builder: (context, state) {
-        return const Placeholder();
-      },
+      builder: (context, state) => const Placeholder(),
     ),
   ],
 );
